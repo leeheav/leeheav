@@ -91,8 +91,10 @@
 </div>
 
 <div align="center">
-  <!-- svg静态图（原 techstack-generator 服务已下线，图标统一改用 skillicons） -->
-  <img src="https://skillicons.dev/icons?i=js,nginx,webpack,eslint,git,postman,webstorm,linux,ubuntu,gmail"/>
+  <!-- svg静态图（skillicons 不支持 eslint，单独使用 devicon 图标） -->
+  <img src="https://skillicons.dev/icons?i=js,nginx,webpack"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eslint/eslint-original.svg" width="48" height="48" alt="ESLint"/>
+  <img src="https://skillicons.dev/icons?i=git,postman,webstorm,linux,ubuntu,gmail"/>
 </div>
 
 <!-- Gif -->
