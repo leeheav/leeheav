@@ -27,11 +27,6 @@
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/leeheav/leeheav/output/github-contribution-grid-snake.svg">
   </picture>
 
-  <!-- 个人信息统计 -->
-  | [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=leeheav&hide=contribs,issues&show_icons=true&theme=radical)](https://github.com/leeheav) | [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leeheav&theme=radical&layout=compact)](https://github.com/leeheav) |
-  | ------------- | ------------- |
-
-
   <!-- 活跃概览（原 activity-graph 公共服务已下线，改用 github-profile-summary-cards） -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leeheav&theme=radical" />
 
